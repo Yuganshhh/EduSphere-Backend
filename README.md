@@ -494,4 +494,13 @@ This project is licensed under the [MIT License](LICENSE.md).
 
 <p align="center">
   Built with ❤️ using Laravel 12 | Ready for Production Deployment
+---
+
+## 📅 Recent Updates
+
+- **Day 2 (17 Jun 2026)**: Added `school:report` command for quick system overview.
+- **Day 1**: Initial School Management Backend setup.
+
+---
+
 </p>
