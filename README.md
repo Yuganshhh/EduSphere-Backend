@@ -498,13 +498,6 @@ This project is licensed under the [MIT License](LICENSE.md).
 
 ## 📅 Recent Updates
 
-- **Day 2 (17 Jun 2026)**: Added `school:report` command for quick system overview.
-- **Day 1**: Initial School Management Backend setup.
-
----
-
-## 📅 Recent Updates
-
 - **Day 3 (18 Jun 2026)**: Added `school:health` command for database & system health check.
 - **Day 2**: Added `school:report` command.
 - **Day 1**: Initial School Management Backend setup.
