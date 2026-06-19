@@ -498,6 +498,7 @@ This project is licensed under the [MIT License](LICENSE.md).
 
 ## 📅 Recent Updates
 
+- **Day 4 (19 Jun 2026)**: Added `cache:clear-all` command for easy cache management.
 - **Day 3 (18 Jun 2026)**: Added `school:health` command for database & system health check.
 - **Day 2**: Added `school:report` command.
 - **Day 1**: Initial School Management Backend setup.
